@@ -15,6 +15,9 @@ dependencies = [
     "questionary",
 ]
 
+[project.scripts]
+my = "my:main"
+
 [tool.setuptools]
 py-modules = [
     "my",

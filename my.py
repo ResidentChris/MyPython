@@ -24,7 +24,7 @@ def command_modules() -> dict[str, type[MyModule]]:
     return {cls.command(): cls for cls in find_modules(classes)}
 
 
-if __name__ == "__main__":
+def main():
     # Initialise colorama
     init()
 
@@ -56,3 +56,7 @@ if __name__ == "__main__":
             else:
                 print("%sUnknown command: %s%s" % (Colour.RED.value, command, Colour.CLEAR.value))
                 break
+
+
+if __name__ == "__main__":
+    main()
